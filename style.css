@@ -4,6 +4,7 @@ body {
     background: #fff;
     color: #111;
     display: flex;
+    font-weight: bold;
     justify-content: center;
     align-items: center;
     height: 100vh;

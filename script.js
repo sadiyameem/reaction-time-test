@@ -1,6 +1,9 @@
 const box = document.getElementById("box");
 const info = document.getElementById("info");
 const result = document.getElementById("result");
+const scoreElements = document.querySelectorAll(".score");
+
+const scoreHistory = [];
 
 let startTime = 0;
 let correctKey = 0;
@@ -15,15 +18,23 @@ function startTest() {
     const delay = Math.random() * 3000 + 1000;
 
     setTimeout(() => {
-        const isRed = Math.random() < 0.5;
+        const colors = ["red", "blue", "green", "yellow", ];
 
-        box.style.background = isRed ? "red" : "blue";
-        correctKey = isRed ? "r" : "b";
+        const randomColor = colors[Math.floor(Math.random() * colors.length)];
+
+        box.style.background = randomColor;
+        const keyMap = {
+            red: "r",
+            blue: "b",
+            green: "g",
+            yellow: "y",
+        };
+        correctKey = keyMap[randomColor];
 
         box.style.display = "block";
         startTime = Date.now();
         active = true;
-        info.textContent = "Press the button!";
+        info.textContent = "Press the key!";
     },delay);
 }
 
