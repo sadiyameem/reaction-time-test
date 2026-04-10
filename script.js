@@ -18,7 +18,7 @@ function startTest() {
     const delay = Math.random() * 3000 + 1000;
 
     setTimeout(() => {
-        const colors = ["red", "blue", "green", "yellow", ];
+        const colors = ["red", "blue", "green", "yellow", "pink", "maroon", "violet", "tan", "cyan", "indigo" ];
 
         const randomColor = colors[Math.floor(Math.random() * colors.length)];
 
@@ -28,6 +28,12 @@ function startTest() {
             blue: "b",
             green: "g",
             yellow: "y",
+            pink: "p",
+            maroon: "m",
+            violet: "v",
+            tan: "t",
+            cyan: "c",
+            indigo: "i"
         };
         correctKey = keyMap[randomColor];
 
