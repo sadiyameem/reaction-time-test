@@ -6,7 +6,7 @@
 # How it works
 - A colored box appears
 - Each color has its own specific key:
-- - Red = R
+  - Red = R
   - Blue = B
   - Green = G
   - Yellow = Y
